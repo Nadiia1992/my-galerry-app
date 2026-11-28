@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Мона Ліза",
+    "year": 1503,
+    "author": "Леонардо да Вінчі",
+    "dimensions": "77 × 53 см",
+    "location": "Лувр, Париж, Франція",
+    "image": "/src/assets/mona-lisa.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Зоряна ніч",
+    "year": 1889,
+    "author": "Вінсент ван Гог",
+    "dimensions": "73.7 × 92.1 см",
+    "location": "Музей сучасного мистецтва, Нью-Йорк, США",
+    "image": "/src/assets/starry-night.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Дівчина з перловою сережкою",
+    "year": 1665,
+    "author": "Ян Вермер",
+    "dimensions": "44.5 × 39 см",
+    "location": "Мауріцгейс, Гаага, Нідерланди",
+    "image": "/src/assets/girl-pearl.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Крик",
+    "year": 1893,
+    "author": "Едвард Мунк",
+    "dimensions": "91 × 73.5 см",
+    "location": "Національний музей, Осло, Норвегія",
+    "image": "/src/assets/the-scream.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Народження Венери",
+    "year": 1485,
+    "author": "Сандро Боттічеллі",
+    "dimensions": "172.5 × 278.5 см",
+    "location": "Галерея Уффіці, Флоренція, Італія",
+    "image": "/src/assets/venus.jpg"
+  }
+]
